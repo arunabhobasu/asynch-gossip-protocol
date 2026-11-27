@@ -1,6 +1,7 @@
-# Asynch Gossip Protocol and Simulator implementation using actor model
+# Asynch Gossip Protocol implementation using actor model
 
 Project 2 of course COP 5615 : Distributed Operating Systems
+
 To determine the convergence of Asynch Gossip algorithm through a simulator based on actors written in Gleam
 
 ## What's Working : 
